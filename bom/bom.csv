@@ -1,0 +1,15 @@
+﻿No.,Item,Description,Quantity,Unit,Manufacturer / Type,Part Number,Unit Price (EGP),Total Price (EGP),Price Source,Notes
+1,Arduino Uno R3,Main controller board,1,piece,Arduino,A000066,350,350,https://electronicsegypt.com/p/arduino-uno-r3-a000066-development-board,
+2,4x4 Matrix Keypad,Membrane keypad for setting temperature and selecting modes,1,piece,,4x4-16KEY,27,27,https://lampatronics.com/product/md-338-membrane-keypad-4x4,
+3,16x2 LCD with I2C,Character display with I2C backpack,1,piece,,LCD1602-I2C,110,110,https://lampatronics.com/product/md-28-character-lcd-2x16-blue-with-soldering-serial-interface-iic-i2c-module,
+4,DC Motor,Small 6V DC motor for the fan prototype,1,piece,,6V-2400RPM (example),10,10,https://lampatronics.com/product/small-dc-motor-3-6v---11000rpm,
+5,L298 Motor Driver Module,Dual H-bridge module for motor direction and PWM speed control,1,piece,,L298N,75,75,https://lampatronics.com/product/md-10-motor-driver-l298n-module-for-arduino,
+6,LM35 Temperature Sensor,Analog temperature sensor,1,piece,,LM35,55,55,https://lampatronics.com/product/lm35dz-temperature-sensors-original-high-quality,
+7,10kΩ Resistor,"10kΩ, 0.25W resistor used with the LM35 circuit",1,piece,,10K-0.25W,1.5,1.5,https://lampatronics.com/product/10c-485-resistor-10k-ohm---1-4w-10pcs,
+8,Red LED,5mm status indicator LED,1,piece,,LED-5MM-RED,0.5,0.5,https://lampatronics.com/product/ld-68-led-red-5mm--2pin,
+9,220Ω Resistor,"220Ω, 0.25W series resistor for the LED",1,piece,,220R-0.25W,1.5,1.5,https://lampatronics.com/product/10c-479-resistor-220-ohm---1-4w-10pcs,
+10,Jumper Wires ,,25,piece,,DUPONT-MF-40,0.64,16,https://www.ram-e-shop.com/shop/bb-j65-bb-j65-connecting-jumper-wires-for-breadboard-arduino-65-wire-7046,
+11,Motor Power Adapter,"Regulated 6V DC, 1A adapter",1,piece,,6V-1A,45,45,https://lampatronics.com/product/dc-power-adapter-12vdc-1a,
+12,830-Point Breadboard,,1,piece,,,30,30,https://electronicsegypt.com/p/mb-102-830-point-solderless-breadboard,
+,,,,,,,,,,
+,TOTAL PRICE,,,,,,,710,, prices are estimates checked on 16 Dec 2026.
